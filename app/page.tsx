@@ -250,14 +250,17 @@ function Result({
         </ul>
       </div>
 
-      <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 flex flex-col gap-3">
-        <p className="text-sm font-bold text-white/85 leading-snug">
+      <div className="rounded-2xl bg-white/[0.07] border border-white/15 p-5 flex flex-col gap-3">
+        <span className="inline-flex self-start items-center px-2.5 py-1 rounded-full bg-[#e6c34a]/15 border border-[#e6c34a]/40 text-[11px] font-semibold text-[#f3d27a] tracking-wide">
+          무료 분석이 도움됐다면
+        </span>
+        <p className="text-[15px] font-bold text-white/90 leading-snug">
           돈길이 매일 무료로 장을 봐주는 이유
         </p>
-        <p className="text-[13px] text-white/65 leading-relaxed">
+        <p className="text-[13px] text-white/70 leading-relaxed">
           혼자 매매하다가 계좌 망가지는 사람을 너무 많이 봤습니다.
         </p>
-        <p className="text-[13px] text-white/65 leading-relaxed">
+        <p className="text-[13px] text-white/70 leading-relaxed">
           도움이 됐다면 커피 한 잔으로 응원해주세요.
           <br />이 응원이 더 많은 무료 장 분석으로 돌아갑니다.
         </p>
@@ -265,9 +268,9 @@ function Result({
           href={TOONATION_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-1 w-full rounded-xl bg-white/10 hover:bg-white/15 active:bg-white/20 border border-white/15 text-white/90 font-semibold py-3.5 text-center text-sm transition"
+          className="mt-1 w-full rounded-xl bg-[#fffaf0] hover:bg-white border-2 border-[#e6c34a] text-[#1a1a1a] font-bold py-4 text-center text-base shadow-[0_4px_14px_-4px_rgba(230,195,74,0.45)] hover:shadow-[0_6px_18px_-4px_rgba(230,195,74,0.6)] active:scale-[0.98] transition"
         >
-          ☕ 돈길 커피 한 잔 응원하기
+          ☕ 돈길 커피 한 잔 보내기
         </a>
       </div>
 

@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import {
   KAKAO_OPEN_CHAT_URL,
   SERVICE_NAME,
+  TOONATION_URL,
   calcResult,
   questions,
 } from "./data";
@@ -249,7 +250,31 @@ function Result({
         </ul>
       </div>
 
+      <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 flex flex-col gap-3">
+        <p className="text-sm font-bold text-white/85 leading-snug">
+          돈길이 매일 무료로 장을 봐주는 이유
+        </p>
+        <p className="text-[13px] text-white/65 leading-relaxed">
+          혼자 매매하다가 계좌 망가지는 사람을 너무 많이 봤습니다.
+        </p>
+        <p className="text-[13px] text-white/65 leading-relaxed">
+          도움이 됐다면 커피 한 잔으로 응원해주세요.
+          <br />이 응원이 더 많은 무료 장 분석으로 돌아갑니다.
+        </p>
+        <a
+          href={TOONATION_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-1 w-full rounded-xl bg-white/10 hover:bg-white/15 active:bg-white/20 border border-white/15 text-white/90 font-semibold py-3.5 text-center text-sm transition"
+        >
+          ☕ 돈길 커피 한 잔 응원하기
+        </a>
+      </div>
+
       <div className="rounded-2xl bg-[#fee500] text-[#1a1a1a] p-5 flex flex-col gap-3">
+        <p className="text-xs font-bold text-[#1a1a1a]/70">
+          무료방에서 매일 장 흐름 같이 보기
+        </p>
         <p className="text-base font-bold leading-snug">
           돈길 무료 카카오톡방에서
           <br />
@@ -263,9 +288,9 @@ function Result({
           href={KAKAO_OPEN_CHAT_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full rounded-xl bg-[#1a1a1a] text-[#fee500] font-bold py-4 text-center text-base active:scale-[0.98] transition"
+          className="w-full rounded-xl bg-[#1a1a1a] text-[#fee500] font-bold py-4 text-center text-base shadow-lg active:scale-[0.98] transition"
         >
-          카카오톡방 무료 입장하기
+          돈길 무료 카톡방 입장하기
         </a>
       </div>
 

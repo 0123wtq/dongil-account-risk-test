@@ -299,6 +299,21 @@ function Result({
         </a>
       </div>
 
+      <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 flex flex-col gap-3">
+        <p className="text-[12px] text-white/55 leading-relaxed">
+          돈길진 유튜브에서 매일 장 흐름과 투자 습관을 같이 점검하세요.
+        </p>
+        <a
+          href="https://www.youtube.com/@%EB%8F%88%EC%9D%98%EA%B8%B8%EB%AA%A9MoneyRoad"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-full rounded-xl bg-[#ff0000] hover:bg-[#e60000] text-white font-bold py-3.5 text-center text-[15px] shadow-md active:scale-[0.98] transition inline-flex items-center justify-center gap-2"
+        >
+          <span aria-hidden className="text-lg leading-none">▶</span>
+          유튜브 ‘돈길진’ 구독하기
+        </a>
+      </div>
+
       <div className="grid grid-cols-2 gap-3">
         <button
           onClick={share}

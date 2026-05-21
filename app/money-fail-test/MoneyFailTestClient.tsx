@@ -87,12 +87,14 @@ function Intro({ onStart }: { onStart: () => void }) {
 
       <div className="flex flex-col gap-3">
         <p className="text-2xl sm:text-3xl font-extrabold leading-snug">
-          내가 계속 돈을 잃는
+          주식 공부를 하는데도
           <br />
-          <span className="text-[#ff4d4d]">진짜 이유</span>는 뭘까?
+          <span className="text-[#ff4d4d]">계좌가 그대로인 이유</span>
         </p>
-        <p className="text-white/70 text-base">
-          질문 10개, 3분 만에 무료로 진단해드려요.
+        <p className="text-white/70 text-[15px] leading-relaxed">
+          종목을 몰라서가 아닐 수 있습니다.
+          <br />
+          진짜 문제는 매수 기준, 비중 관리, 복기 습관에 있을 수 있습니다.
         </p>
       </div>
 
@@ -181,7 +183,7 @@ function Result({
   const { result, percent } = calcResult(totalScore);
 
   async function share() {
-    const shareText = `내 ‘돈 잃는 매매 습관’ 점수: ${percent}% (${result.title})\n나도 진단해보기 👉`;
+    const shareText = `내가 주식으로 돈 못 버는 이유: ${percent}% (${result.title})\n나도 진단해보기 👉`;
     const shareUrl =
       typeof window !== "undefined" ? window.location.href : "";
     if (typeof navigator !== "undefined" && navigator.share) {
@@ -216,7 +218,7 @@ function Result({
         >
           {percent}%
         </div>
-        <div className="text-white/70 text-sm">내 ‘돈 잃는 매매 습관’ 점수</div>
+        <div className="text-white/70 text-sm">내가 주식으로 돈 못 버는 정도</div>
         <div className="mt-2 flex items-center gap-2 text-2xl font-bold">
           <span>{result.emoji}</span>
           <span>{result.title}</span>

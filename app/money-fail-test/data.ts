@@ -227,4 +227,4 @@ export function calcResult(totalScore: number): {
 
 export const KAKAO_OPEN_CHAT_URL = "https://open.kakao.com/o/ga8p3LKf";
 export const TOONATION_URL = "https://toon.at/donate/dongil";
-export const SERVICE_NAME = "돈 잃는 매매 습관 테스트";
+export const SERVICE_NAME = "내가 주식으로 돈 못 버는 이유 테스트";
